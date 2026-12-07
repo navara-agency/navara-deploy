@@ -3,12 +3,13 @@ const logger = require('../config/logger');
 
 const cache = new LRUCache({ max: 1000, ttl: 1000 * 60 * 60 * 24 });
 
-const FALLBACK = { market: 'Egypt', countryCode: null };
+// Egypt gets the Cairo HQ contacts; Saudi Arabia, the Gulf and everyone else
+// get the Saudi branch (Navara Tech Co., Buraidah).
+const FALLBACK = { market: 'KSA', countryCode: null };
 
 function mapCountryToMarket(countryCode) {
   if (countryCode === 'EG') return 'Egypt';
-  if (countryCode === 'SA') return 'KSA';
-  return 'Egypt';
+  return 'KSA';
 }
 
 async function lookupMarket(ip, { skipCache = false } = {}) {

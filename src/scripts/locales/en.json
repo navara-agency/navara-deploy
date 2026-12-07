@@ -1,24 +1,24 @@
 {
   "floatingContacts": {
     "phone": "Call us",
-    "whatsapp": "Chat on WhatsApp",
+    "whatsapp": "Chat with us on WhatsApp",
     "whatsappLabel": "WhatsApp",
     "instagram": "Follow us on Instagram",
     "instagramLabel": "Instagram",
-    "linkedin": "Connect on LinkedIn",
+    "linkedin": "Connect with us on LinkedIn",
     "linkedinLabel": "LinkedIn"
   },
 
   "common": {
     "cta": {
       "bookCall": "Book a Call",
-      "whatsapp": "Send Inquiry on WhatsApp"
+      "whatsapp": "Send an Inquiry on WhatsApp"
     },
     "placeholder": {
       "caseStudy": "Case study coming soon",
       "testimonial": "Client testimonial coming soon",
-      "clientLogos": "Client logos, coming soon",
-      "partnerBadge": "Partner badge placeholder"
+      "clientLogos": "Client logos coming soon",
+      "partnerBadge": "Partner badge coming soon"
     }
   },
 
@@ -27,7 +27,7 @@
       "services": "Services",
       "about": "About",
       "industries": "Industries",
-      "howWeWork": "How We Work",
+      "howWeWork": "Our Method",
       "faqs": "FAQs",
       "contact": "Contact"
     },
@@ -42,149 +42,153 @@
   },
 
   "footer": {
-    "tagline": "integrated growth partner™",
-    "description": "Structured marketing execution for ambitious brands in Egypt and KSA.",
+    "tagline": "Integrated Growth Partner",
+    "description": "Structured marketing execution for ambitious brands in Saudi Arabia and Egypt. Clarity over noise.",
     "services": {
       "heading": "Services",
-      "brandPresence": "Brand Presence Management",
-      "performance": "Performance Marketing",
-      "integrated": "Integrated Growth Management",
-      "creative": "Creative & Content Execution",
-      "seo": "SEO & Organic Support"
+      "brandPresence": "Brand Presence",
+      "performance": "Demand Generation & Ads",
+      "integrated": "Growth Partner 360",
+      "creative": "Content & Design",
+      "seo": "SEO & Organic Growth"
     },
     "company": {
       "heading": "Company",
       "about": "About",
       "industries": "Industries",
-      "howWeWork": "How We Work",
+      "howWeWork": "Our Method",
       "contact": "Contact"
     },
     "connect": {
       "heading": "Connect",
-      "whatsapp": "Chat with us on WhatsApp",
+      "whatsapp": "Chat on WhatsApp",
       "linkedin": "LinkedIn",
       "instagram": "Instagram",
-      "email": "hello@navara.com"
+      "email": "info@navaraagency.com"
     },
-    "copyright": "© 2026 Navara. All rights reserved.",
-    "adSpendNote": "Ad spend is separate from management fees unless otherwise agreed in writing."
+    "offices": {
+      "ksa": "Saudi branch: Al Safra, Buraidah 52382",
+      "egypt": "Headquarters: Fifth Settlement, New Cairo"
+    },
+    "legal": "Navara Tech Co. · Unified No. 7055654672 · VAT No. 315188245400003",
+    "copyright": "© 2026 Navara. All rights reserved."
   },
 
   "home": {
     "seo": {
-      "title": "Integrated Growth Marketing Partner in Egypt & KSA | Navara",
-      "description": "Navara helps established brands in Egypt and KSA strengthen digital presence, customer acquisition, and long-term growth through structured execution and premium client experience."
+      "title": "Navara | Integrated Growth Marketing Partner in Saudi Arabia & Egypt",
+      "description": "Navara is an integrated growth marketing agency for ambitious brands in Saudi Arabia and Egypt. Strategy, creative, advertising and technology in one structured model, with clear numbers and measurable results."
     },
     "hero": {
-      "eyebrow": "Egypt & KSA",
-      "h1Line1": "Structured {{word}}",
-      "h1CycleWords": ["Growth.", "Results.", "Impact.", "Success."],
-      "h1Line2": "Premium Execution.",
-      "sub": "One integrated partner for brand, content, and performance.",
-      "support": "No disconnected activity. No guesswork.",
-      "body": "Navara helps established businesses strengthen brand presence, improve customer acquisition, and build long-term growth through strategy, creative execution, paid media support, and premium client experience."
+      "eyebrow": "Saudi Arabia · Egypt",
+      "h1Line1": "Structured {{word}}.",
+      "h1CycleWords": ["growth", "presence", "demand", "impact"],
+      "h1Line2": "Execution without noise.",
+      "sub": "One partner for brand, content, advertising and technology.",
+      "support": "No random activity. No guesswork.",
+      "body": "Navara helps ambitious brands build a consistent presence, turn attention into demand, and grow in ways you can measure, through a structured model where we own the numbers and report them as they are."
     },
     "trust": {
-      "heading": "Trusted by ambitious businesses building stronger digital growth",
+      "heading": "Trusted by ambitious brands in Saudi Arabia and Egypt",
       "chips": {
-        "focus": "Egypt & KSA Focus",
-        "model": "Integrated Growth Model",
-        "experience": "Premium Client Experience",
-        "delivery": "Structured Monthly Delivery"
+        "focus": "Saudi Arabia & Egypt",
+        "model": "Integrated growth model",
+        "experience": "Transparent reporting",
+        "delivery": "Structured monthly delivery"
       }
     },
     "whoWeHelp": {
-      "h2": "Built for brands that need more than random marketing activity",
-      "body": "We work with established businesses that need a stronger digital presence, better acquisition systems, and a more organized marketing partner. Navara is designed for ambitious brands in Egypt and KSA that value execution quality, operating clarity, and long-term growth."
+      "h2": "For brands that need more than scattered marketing activity",
+      "body": "We work with businesses that want a stronger digital presence, clearer acquisition systems, and an organized marketing partner accountable for results. We serve ambitious brands in Saudi Arabia and Egypt with one team and one method."
     },
     "services": {
-      "h2": "Services built around growth, not disconnected tasks",
-      "subheading": "We connect strategy, creative execution, paid media, and performance management in one structured monthly operating model.",
-      "cta": "Explore Our Services",
+      "h2": "Services built around growth, not isolated tasks",
+      "subheading": "We bring strategy, creative, advertising and technology together in one monthly operating model.",
+      "cta": "Explore our services",
       "card1": {
-        "title": "Brand Presence Management",
-        "body": "Build a stronger and more consistent digital presence through structured monthly content planning, creative execution, and account management."
+        "title": "Brand Presence",
+        "body": "A consistent presence and an identity that holds across every platform: content planning, design and monthly account management."
       },
       "card2": {
-        "title": "Performance Marketing",
-        "body": "Support lead generation and acquisition through campaign strategy, paid media execution (Meta & Google Ads), and ongoing optimization."
+        "title": "Demand Generation",
+        "body": "Attention that turns into demand, and demand that turns into customers: tracking setup, campaign management and continuous optimization."
       },
       "card3": {
-        "title": "Integrated Growth Management",
-        "body": "Combine brand, content, paid media, and performance support into one structured monthly operating model."
+        "title": "Growth Partner 360",
+        "body": "One partner, one accountability: every growth tool working together, led by strategy and reviewed monthly."
       },
       "card4": {
-        "title": "Creative & Content Execution",
-        "body": "Graphic design, motion design, short-form video editing, and content planning aligned to real business priorities."
+        "title": "Content & Design",
+        "body": "Design, motion, short-form video and content planning tied to real business goals."
       },
       "card5": {
         "title": "Reporting & Account Management",
-        "body": "Clear monthly reporting, review cadence, and service coordination designed to protect both quality and accountability."
+        "body": "Clear monthly reports, regular reviews, and account management that protects both quality and accountability."
       }
     },
     "whyNavara": {
       "h2": "Why ambitious brands choose Navara",
       "point1": {
-        "title": "Business-first approach",
-        "body": "We build around business need, not random service lists."
+        "title": "Clarity",
+        "body": "You always know what is being done, when, and why."
       },
       "point2": {
-        "title": "Integrated execution model",
-        "body": "We combine brand execution and growth execution in one structured model."
+        "title": "Business first",
+        "body": "We start from the real business need, not a ready-made service list."
       },
       "point3": {
-        "title": "Premium quality focus",
-        "body": "We prioritize premium service quality and a better client experience."
+        "title": "Accountability",
+        "body": "Every month has a plan, deliverables and a review, and we report the numbers as they are."
       },
       "point4": {
-        "title": "Controlled delivery",
-        "body": "We protect delivery through defined scope, clear process, and controlled expansion."
+        "title": "Quality control",
+        "body": "Defined scope and clear approval flows protect the quality of every deliverable."
       },
       "point5": {
-        "title": "Built for Egypt & KSA",
-        "body": "We are designed for ambitious established brands in Egypt and KSA."
+        "title": "Two markets",
+        "body": "Headquartered in New Cairo, with a branch in Buraidah, Saudi Arabia."
       }
     },
     "howWeWorkSummary": {
-      "h2": "A clearer process from discovery to execution",
-      "cta": "See How We Work",
+      "h2": "5 steps. Nothing random.",
+      "cta": "See our method",
       "step1": {
         "number": "01",
-        "title": "Discovery",
-        "body": "Understand the business model, current digital maturity, goals, and operating needs."
+        "title": "Discover",
+        "body": "We understand the brand, its goals, its business model and its current digital position."
       },
       "step2": {
         "number": "02",
-        "title": "Recommendation",
-        "body": "Match the right structure to the right need: presence, acquisition, or integrated growth."
+        "title": "Recommend",
+        "body": "We structure the engagement around the need: brand presence, demand generation, or the full growth partnership."
       },
       "step3": {
         "number": "03",
-        "title": "Planning",
-        "body": "Build the monthly plan, scope, priorities, and approval flow."
+        "title": "Plan",
+        "body": "We set the roadmap, scope, priorities and approval flow."
       },
       "step4": {
         "number": "04",
-        "title": "Execution",
-        "body": "Deliver content, campaigns, creative production, and account coordination through a structured monthly model."
+        "title": "Execute",
+        "body": "We deliver content, campaigns and marketing services through a structured monthly cycle."
       },
       "step5": {
         "number": "05",
-        "title": "Reporting & Optimization",
-        "body": "Review results, align priorities, and improve the next cycle."
+        "title": "Review & improve",
+        "body": "We lift performance and refine the strategy every cycle."
       }
     },
     "proof": {
-      "h2": "Execution designed to support quality and business outcomes",
-      "intro": "Navara is built to help established brands improve visibility, acquisition, and delivery discipline through structured monthly execution.",
-      "cta": "View Selected Work"
+      "h2": "Proven results, not promises",
+      "intro": "We help brands improve visibility, acquisition and sales through structured, measurable monthly execution.",
+      "cta": "View selected work"
     },
     "stats": {
       "heading": "Built on results, not promises",
-      "stat1": { "number": "50+", "numericValue": 50, "label": "Brands Served" },
-      "stat2": { "number": "2", "numericValue": 2, "label": "Markets Covered" },
-      "stat3": { "number": "5+", "numericValue": 5, "label": "Years Experience" },
-      "stat4": { "number": "98%", "numericValue": 98, "label": "Client Satisfaction" }
+      "stat1": { "number": "50+", "numericValue": 50, "label": "Brands we have worked with" },
+      "stat2": { "number": "2", "numericValue": 2, "label": "Markets: Saudi Arabia & Egypt" },
+      "stat3": { "number": "5+", "numericValue": 5, "label": "Years of experience" },
+      "stat4": { "number": "98%", "numericValue": 98, "label": "Client satisfaction" }
     },
     "testimonials": {
       "h2": "What clients value most about working with Navara"
@@ -193,227 +197,233 @@
       "h2": "Frequently Asked Questions",
       "item1": {
         "q": "What kind of businesses does Navara work with?",
-        "a": "Navara works with established businesses in Egypt and KSA that need stronger digital presence, better acquisition systems, and a more structured marketing partner."
+        "a": "We work with ambitious brands in Saudi Arabia and Egypt that need a stronger digital presence, clearer acquisition systems and an organized marketing partner, across e-commerce, healthcare, real estate, restaurants and retail."
       },
       "item2": {
         "q": "Do you work on monthly retainers or one-off projects?",
-        "a": "Our preferred model is structured monthly retainers because they create better planning, accountability, and execution quality. Selected add-ons or launch work can be handled separately where relevant."
+        "a": "Our core model is the monthly partnership, because it allows better planning, accountability and execution quality. Standalone projects such as launches and store builds are available when needed."
       },
       "item3": {
-        "q": "Do you show package names publicly on the website?",
-        "a": "No. We present services publicly by business need and recommend the right structure after discovery."
+        "q": "Where are your offices?",
+        "a": "Our headquarters are in the Fifth Settlement, New Cairo, and our Saudi branch, Navara Tech Co., is in Al Safra, Buraidah. We serve clients in both markets, on site and remotely."
       },
       "item4": {
-        "q": "Is ad spend included in your management fee?",
-        "a": "Ad spend is separate from management fees unless otherwise agreed in writing."
+        "q": "Do you issue tax invoices in Saudi Arabia?",
+        "a": "Yes. Saudi clients contract with Navara Tech Co. (Unified No. 7055654672, VAT No. 315188245400003), and tax invoices are issued in SAR in line with e-invoicing requirements."
       },
       "item5": {
         "q": "How do we get started?",
-        "a": "The fastest starting point is a short intro call or a WhatsApp inquiry so we can understand your goals, current setup, and the best-fit scope."
+        "a": "The fastest start is a short free consultation or a WhatsApp message, where we understand your goals and current setup and suggest the right scope."
       },
       "item6": {
         "q": "What makes working with Navara different?",
-        "a": "We operate through a structured partnership model that combines strategy, execution, and follow-through, with a strong focus on service quality, operational clarity, and a premium client experience."
+        "a": "We combine strategy, creative, advertising and technology in one structured model, with an integrated team across digital marketing, development and UX, and we report the numbers as they are."
       },
       "item7": {
-        "q": "How do we know which service is right for our business?",
-        "a": "We begin by understanding the nature of your business, your goals, and your current situation, then determine whether the right fit is digital presence development, growth and acquisition support, or integrated growth management."
+        "q": "How do we know which service fits our business?",
+        "a": "We start by understanding your business and goals, then recommend the right path: Brand Presence, Demand Generation, or Growth Partner 360."
       }
     },
     "cta": {
       "h2": "Let's build a clearer growth system for your brand",
-      "body": "If your brand needs stronger visibility, better acquisition, and a more reliable monthly marketing partner, Navara is ready to help."
+      "body": "If your brand needs a stronger presence, better acquisition and a monthly partner accountable for results, we are ready to start."
     }
   },
 
   "about": {
+    "stats": {
+      "clients": "Clients",
+      "countries": "Countries served",
+      "roas": "Avg. ROAS"
+    },
     "seo": {
       "title": "About Navara | Integrated Growth Marketing Partner",
-      "description": "Navara is an integrated growth marketing partner for ambitious brands in Egypt and KSA."
+      "description": "Navara is an integrated growth marketing agency headquartered in New Cairo with a branch in Buraidah, Saudi Arabia. We build brands that grow with purpose."
     },
     "hero": {
-      "h1": "About Navara",
-      "body": "Navara is an integrated growth marketing partner for ambitious brands in Egypt and KSA, helping established businesses strengthen brand presence, customer acquisition, and long-term growth through structured execution and premium client experience."
+      "h1": "We build brands that grow with purpose.",
+      "body": "Navara is an integrated growth marketing agency working with ambitious brands in Saudi Arabia and Egypt. We bring strategy, creative, advertising and technology together in one structured model. We start with structure, own the numbers, and report them as they are."
     },
     "story": {
       "h2": "Our Story",
-      "body": "Navara was built for brands that need more than disconnected marketing activity. We combine strategy, creative production, paid media support, and organized delivery into one operating model designed to protect both quality and growth."
+      "body": "Navara started in Cairo for brands that needed more than scattered marketing activity, then expanded to Saudi Arabia with a registered branch in Buraidah, Navara Tech Co. Today we serve both markets with one team and one method that protects quality and growth together."
     },
     "mission": {
       "h3": "Our Mission",
-      "body": "To help established businesses grow through clearer strategy, stronger execution, and a premium client experience built on structure, quality, and accountability."
+      "body": "Structured, accountable marketing execution that drives measurable growth."
     },
     "vision": {
       "h3": "Our Vision",
-      "body": "To become a trusted integrated growth partner for ambitious brands in Egypt and KSA, known for premium execution, operational clarity, and long-term client relationships."
+      "body": "To be the most trusted growth partner for ambitious brands in the region."
     },
     "approach": {
-      "h2": "Our Approach",
+      "h2": "Our Values",
       "pillar1": {
-        "title": "Real business need first",
-        "body": "We build solutions around actual business challenges, not generic service packages."
+        "title": "Clarity",
+        "body": "Defined goals, clear scope, and communication without ambiguity."
       },
       "pillar2": {
-        "title": "Structured monthly delivery",
-        "body": "Our operating model is built for consistency, quality, and execution clarity every month."
+        "title": "Business first",
+        "body": "We build around the real business need, not generic packages."
       },
       "pillar3": {
-        "title": "Clear approvals and reporting",
-        "body": "Every deliverable has a defined approval flow and reporting cadence."
+        "title": "Accountability",
+        "body": "Every month has a plan, deliverables and a report, and we own the results."
       },
       "pillar4": {
-        "title": "Controlled scope expansion",
-        "body": "We grow the scope purposefully, protecting quality as we scale."
+        "title": "Structured growth",
+        "body": "We scale in deliberate steps that protect quality as we grow."
       },
       "pillar5": {
-        "title": "Long-term partnership mindset",
-        "body": "We measure success over months and years, not single campaigns."
+        "title": "Quality control",
+        "body": "Approval and review flows that keep every deliverable worthy of your brand."
       }
     },
     "markets": {
-      "h2": "Markets We Serve",
+      "h2": "Where We Are",
       "egypt": {
-        "name": "Egypt",
-        "body": "Supporting ambitious Egyptian brands with structured digital growth, creative execution, and performance marketing."
+        "name": "Egypt · Headquarters",
+        "body": "Fifth Settlement, New Cairo. Home of our strategy, creative and development teams."
       },
       "ksa": {
-        "name": "Saudi Arabia (KSA)",
-        "body": "Helping KSA brands strengthen their digital presence, improve acquisition, and operate with a clearer monthly marketing model."
+        "name": "Saudi Arabia · Buraidah Branch",
+        "body": "Navara Tech Co., Al Safra, Buraidah 52382. Serving brands across the Kingdom."
       }
     },
     "cta": {
-      "h2": "Ready to build a stronger brand presence?",
+      "h2": "Ready to build a stronger presence?",
       "body": ""
     }
   },
 
   "services": {
     "seo": {
-      "title": "Growth Marketing, Performance & Creative Services | Navara",
-      "description": "Navara provides integrated marketing services for ambitious brands in Egypt and KSA, brand presence, performance marketing, creative production, and more."
+      "title": "Services | Three Ways to Work with Navara",
+      "description": "Brand Presence, Demand Generation and Growth Partner 360. Integrated marketing services for ambitious brands in Saudi Arabia and Egypt."
     },
     "hero": {
-      "h1": "Services built for growth, clarity, and execution quality",
-      "body": "Navara provides integrated marketing support for ambitious brands in Egypt and KSA. Our services are designed around real business need, stronger presence, better acquisition, and more structured growth execution."
+      "h1": "Three ways to work with Navara",
+      "body": "We design the engagement around your real need: a consistent presence, demand that turns into sales, or one partner who owns growth end to end."
     },
     "stage": {
-      "eyebrow": "Service stage",
-      "h2": "Tap a service and watch the growth system reconfigure"
+      "eyebrow": "Service Stage",
+      "h2": "Pick a service and watch the growth system take shape"
     },
     "service1": {
-      "title": "Brand Presence Management",
-      "body": "For businesses that need stronger consistency, better presentation, and organized monthly content execution.",
-      "includes": "Social media content planning · Graphic design & creative · Monthly account management · Brand consistency oversight"
+      "title": "Brand Presence",
+      "body": "A consistent presence and an identity that holds across every platform.",
+      "includes": "Social media content planning · Design and creative assets · Monthly account management · Brand consistency control"
     },
     "service2": {
-      "title": "Performance Marketing",
-      "body": "For businesses focused on leads, bookings, inquiries, and acquisition performance.",
-      "includes": "Meta Ads management · Google Ads management · Campaign strategy & optimization · Performance reporting"
+      "title": "Demand Generation",
+      "body": "Attention that turns into demand, and demand that turns into customers.",
+      "includes": "Tracking setup · Campaign management on Meta, Google, Snapchat and TikTok · Campaign strategy and optimization · Performance reporting"
     },
     "service3": {
-      "title": "Integrated Growth Management",
-      "body": "For businesses that need one partner managing brand presence, creative production, paid media, and strategic review together.",
-      "includes": "Everything in Brand Presence + Performance, plus strategic monthly review and integrated planning."
+      "title": "Growth Partner 360",
+      "body": "One partner. One accountability. Every growth tool.",
+      "includes": "Everything in Brand Presence · Everything in Demand Generation · Monthly strategy review · Integrated planning and reporting"
     },
     "service4": {
-      "title": "Creative & Content Execution",
-      "body": "Visual content and creative assets that support commercial goals.",
-      "includes": "Graphic design · Motion design · Short-form video editing · Content planning & scheduling"
+      "title": "Content & Design",
+      "body": "Visual content and creative assets that serve business goals.",
+      "includes": "Graphic design · Motion graphics · Short-form video editing · Content planning and scheduling"
     },
     "service5": {
-      "title": "SEO & Organic Support",
-      "body": "SEO guidance, keyword direction, and search-oriented content support.",
-      "includes": "SEO audit & guidance · Keyword direction · Search-oriented content support · Visibility monitoring"
+      "title": "Stores & SEO",
+      "body": "Stores and websites that sell, and organic visibility that supports growth.",
+      "includes": "Store builds on Salla, Zid, Shopify and WooCommerce · SEO audits · Keyword research · Search-led content"
     },
     "service6": {
-      "title": "Extended Support (Add-ons)",
-      "body": "For businesses with additional or specialized needs.",
-      "includes": "Community management & messaging · Bilingual execution (Arabic/English) · Branch or additional brand support · Advanced reporting & dashboards · Additional creative production capacity"
+      "title": "Add-ons",
+      "body": "For specialized or extended needs.",
+      "includes": "Photography and videography · Community and inbox management · Email marketing · Extra branches or brands · Advanced dashboards"
     },
     "packages": {
       "eyebrow": "Choose your growth path",
       "h2": "Three ways to work with Navara",
-      "featuredBadge": "Most Complete",
+      "featuredBadge": "Most complete",
       "package1": {
         "name": "Brand Presence",
-        "tagline": "Build authority and show up consistently across every touchpoint.",
-        "bestFor": "For businesses building their digital foundation",
+        "tagline": "A consistent presence. An identity that holds across every platform.",
+        "bestFor": "For brands building their digital foundation",
         "f1": "Social media content planning",
-        "f2": "Graphic design & creative assets",
+        "f2": "Design and creative assets",
         "f3": "Monthly account management",
-        "f4": "Brand consistency oversight"
+        "f4": "Brand consistency control"
       },
       "package2": {
         "name": "Demand Generation",
-        "tagline": "Turn attention into inbound leads, inquiries, and paying clients.",
-        "bestFor": "For businesses ready to scale acquisition",
-        "f1": "Meta & Google Ads management",
-        "f2": "Campaign strategy & optimization",
-        "f3": "Performance reporting",
-        "f4": "SEO & organic visibility support"
+        "tagline": "Attention that turns into demand, and demand that turns into customers.",
+        "bestFor": "For brands ready to grow orders and sales",
+        "f1": "Tracking setup",
+        "f2": "Ad campaign management",
+        "f3": "Campaign strategy and optimization",
+        "f4": "Performance reporting"
       },
       "package3": {
         "name": "Growth Partner 360",
-        "tagline": "One partner. Every growth lever. Fully integrated and strategically led.",
-        "bestFor": "For ambitious brands that want the full system",
+        "tagline": "One partner. One accountability. Every growth tool.",
+        "bestFor": "For brands that want everything working together",
         "f1": "Everything in Brand Presence",
         "f2": "Everything in Demand Generation",
-        "f3": "Monthly strategic review",
-        "f4": "Integrated planning & reporting"
+        "f3": "Monthly strategy review",
+        "f4": "Integrated planning and reporting"
       }
     },
     "philosophy": {
-      "note": "We do not list fixed packages or public pricing. After understanding your business, goals, and current setup, we recommend the right structure and define a clear scope tailored to your needs."
+      "note": "We don't publish fixed prices. Once we understand your business, goals and current setup, we recommend the right path and agree a clear written scope, in SAR or EGP depending on your market."
     },
     "cta": {
-      "h2": "Need the right service mix for your business?",
+      "h2": "Need the right path for your business?",
       "body": ""
     }
   },
 
   "industries": {
     "seo": {
-      "title": "Industries We Serve | Navara, Egypt & KSA",
-      "description": "Navara works with established brands in healthcare, ecommerce, real estate, automotive, and more across Egypt and KSA."
+      "title": "Industries | Navara, Saudi Arabia & Egypt",
+      "description": "Navara works with ambitious brands in e-commerce, healthcare, real estate, restaurants and retail across Saudi Arabia and Egypt."
     },
     "hero": {
-      "h1": "Built for ambitious brands in high-opportunity sectors",
-      "body": "Navara focuses on established businesses in Egypt and KSA, especially brands that need stronger presence, better acquisition, and a more reliable monthly operating partner."
+      "h1": "Industries We Serve",
+      "badge": "7 Industries · Saudi Arabia & Egypt",
+      "body": "We focus on ambitious brands in Saudi Arabia and Egypt that need a stronger presence, clearer acquisition and a dependable monthly operating partner."
     },
     "industry1": {
       "title": "Healthcare",
-      "body": "Support clinics, centers, and healthcare brands that need trust-building content, stronger visibility, and clearer lead generation. Hospitals, clinics, medical centers, and laboratories."
+      "body": "Clinics, medical centers and dental practices that need trust-building content, stronger visibility and more bookings."
     },
     "industry2": {
-      "title": "Ecommerce",
-      "body": "Help growing stores and online brands improve acquisition, content execution, and coordinated growth activity."
+      "title": "E-commerce",
+      "body": "Stores on Salla, Zid, Shopify and WooCommerce, from the store build to the campaigns that lift sales."
     },
     "industry3": {
-      "title": "Recurring Service Businesses",
-      "body": "Support businesses built on recurring demand that need better visibility, local relevance, and more consistent lead flow."
+      "title": "Restaurants & Services",
+      "body": "Restaurants, cafés and service businesses that rely on repeat demand and need a strong local presence and a steady flow of orders."
     },
     "industry4": {
       "title": "Real Estate",
-      "body": "Development, brokerage, and real estate investment, stronger digital presence and lead generation."
+      "body": "Development and property marketing: a professional digital presence and qualified lead generation."
     },
     "industry5": {
       "title": "Automotive",
-      "body": "Car dealerships, auto-related businesses, and spare parts, visibility and acquisition support."
+      "body": "Showrooms, spare parts and maintenance services: wider visibility and sharper acquisition."
     },
     "industry6": {
-      "title": "Specialized Retail",
-      "body": "Specialized stores and niche retail businesses that need structured content and campaign execution."
+      "title": "Fashion & Retail",
+      "body": "Abaya, fashion, gift and fragrance brands that need distinctive content and campaigns that sell."
     },
     "industry7": {
-      "title": "Multi-Branch Brands",
-      "body": "Serve brands that need clearer coordination, approvals, and structured growth across branches or business units. Chains and organizations operating across multiple locations."
+      "title": "Education & Multi-branch",
+      "body": "Schools, institutions and chains operating in several locations that need coordination, approvals and structured growth."
     },
     "marketFocus": {
-      "h2": "Our Market Focus",
+      "h2": "Where We Work",
       "egypt": "Egypt",
-      "ksa": "Saudi Arabia (KSA)",
-      "egyptBody": "Serving ambitious Egyptian brands across Cairo, Alexandria, and beyond.",
-      "ksaBody": "Supporting KSA brands in Riyadh, Jeddah, and growing digital markets."
+      "ksa": "Saudi Arabia",
+      "egyptBody": "Headquartered in the Fifth Settlement, New Cairo, serving brands across the country.",
+      "ksaBody": "Branch in Buraidah, Qassim, serving brands in Riyadh, Jeddah, Dammam and across the Kingdom."
     },
     "cta": {
       "h2": "Tell us about your brand",
@@ -423,57 +433,48 @@
 
   "howWeWork": {
     "seo": {
-      "title": "How Navara Works | Structured Marketing Process",
-      "description": "Navara's 5-step process: Discovery, Recommendation, Planning, Execution, and Optimization, built for clarity and quality."
+      "title": "Our Method | 5 Steps, Nothing Random | Navara",
+      "description": "Navara's 5-step method: Discover, Recommend, Plan, Execute, Review & improve. Built on clarity, accountability and quality control."
     },
     "hero": {
-      "h1": "How Navara works",
-      "body": "Our work is built around clarity, accountability, and a monthly operating rhythm that protects both quality and progress."
+      "h1": "5 steps. Nothing random.",
+      "body": "Our work runs on clarity, accountability and a steady monthly rhythm that protects quality and progress together."
     },
     "process": {
-      "h2": "Our 5-Step Process",
+      "h2": "Our method in 5 steps",
       "step1": {
         "number": "01",
-        "title": "Discovery",
-        "body": "We understand the brand, commercial priorities, channels, current setup, and operating maturity before recommending the right scope."
+        "title": "Discover",
+        "body": "We understand the brand, its goals, its current channels and digital maturity before recommending any scope."
       },
       "step2": {
         "number": "02",
-        "title": "Recommendation",
-        "body": "We structure the work around the real need: stronger brand presence, better acquisition, or a more integrated growth model."
+        "title": "Recommend",
+        "body": "We structure the engagement around the real need: Brand Presence, Demand Generation, or Growth Partner 360."
       },
       "step3": {
         "number": "03",
-        "title": "Planning",
-        "body": "We build the monthly plan, define priorities, confirm workflows, and align on approvals and reporting."
+        "title": "Plan",
+        "body": "We set the roadmap, define priorities, and agree the workflow, approvals and reporting."
       },
       "step4": {
         "number": "04",
-        "title": "Execution",
-        "body": "We deliver content, campaigns, creative production, and account coordination through a controlled monthly process."
+        "title": "Execute",
+        "body": "We deliver and run content, campaigns and creative through a disciplined monthly cycle."
       },
       "step5": {
         "number": "05",
-        "title": "Review & Optimization",
-        "body": "We review results, identify next priorities, and refine the next cycle with better clarity."
+        "title": "Review & improve",
+        "body": "We read the results, lift performance and refine the strategy for the next cycle."
       }
     },
     "benefits": {
-      "h2": "What This Means for Clients",
-      "clarity": {
-        "title": "Clarity",
-        "body": "You always know what is being done, when, and why."
-      },
-      "accountability": {
-        "title": "Accountability",
-        "body": "Every month has a plan, deliverables, and a review."
-      },
-      "quality": {
-        "title": "Quality Control",
-        "body": "Defined scope and approval flows protect the output."
-      }
+      "h2": "What This Means for You",
+      "clarity": { "title": "Clarity", "body": "You always know what is being done, when, and why." },
+      "accountability": { "title": "Accountability", "body": "Every month has a plan, deliverables and a review." },
+      "quality": { "title": "Quality Control", "body": "Defined scope and approval flows protect the output." }
     },
-    "closing": "A structured process protects execution quality, communication clarity, and delivery timelines.",
+    "closing": "A structured method protects execution quality, clear communication and on-time delivery.",
     "cta": {
       "h2": "Ready to start a structured growth partnership?",
       "body": ""
@@ -482,55 +483,55 @@
 
   "contact": {
     "seo": {
-      "title": "Book a Call with Navara | Egypt & KSA",
-      "description": "Book a call or send an inquiry to Navara, integrated growth marketing partner for ambitious brands in Egypt and KSA."
+      "title": "Contact | Start a Growth Partnership with Navara",
+      "description": "Book a free consultation with Navara. Saudi branch in Buraidah, headquarters in New Cairo. Saudi phone +966 59 297 7770."
     },
     "hero": {
-      "h1": "Let's talk about your next stage of growth",
-      "body": "Whether your priority is stronger brand presence, better acquisition, or a more integrated monthly marketing partner, Navara is ready to understand your business and recommend the right direction."
+      "h1": "Start a clear growth partnership with Navara",
+      "body": "Whether your priority is a stronger presence, more demand, or a monthly partner who owns growth end to end, we start by understanding your business and then recommend the right path."
     },
     "info": {
       "h2": "Get in Touch",
-      "body": "Whether you're ready to start your journey or just have questions, we're here to help guide you with clarity.",
-      "email1": "hello@navara.com",
-      "email2": "info@navara.com",
+      "body": "Whether you are ready to start or just have a question, our team will answer clearly.",
+      "email1": "info@navaraagency.com",
+      "email2": "info@navaraagency.com",
       "whatsapp": "Chat with us on WhatsApp",
-      "office": "Cairo, Egypt · Riyadh, KSA",
-      "hours": "Mon–Fri: 9:00 AM – 6:00 PM",
-      "expectation": "We review each inquiry based on business need, scope clarity, and fit with our operating model."
+      "office": "Saudi Arabia: Al Safra, Buraidah 52382 · Egypt: Fifth Settlement, New Cairo",
+      "hours": "Sunday – Thursday: 10:00 AM – 6:00 PM",
+      "expectation": "We review every request carefully and reply within one business day."
     },
     "form": {
-      "title": "Tell us about your business",
+      "title": "Tell Us About Your Business",
       "fullName": "Full Name",
       "fullNamePlaceholder": "Your full name",
-      "businessName": "Business / Company",
-      "businessNamePlaceholder": "Your business or company name",
+      "businessName": "Company / Brand",
+      "businessNamePlaceholder": "Your company or brand name",
       "market": "Market",
       "marketPlaceholder": "Select your market",
       "marketOptions": {
         "egypt": "Egypt",
-        "ksa": "Saudi Arabia (KSA)",
+        "ksa": "Saudi Arabia",
         "both": "Both",
         "other": "Other"
       },
-      "industry": "Industry (optional)",
+      "industry": "Industry",
       "industryPlaceholder": "Select your industry",
       "industryOptions": {
         "healthcare": "Healthcare",
-        "ecommerce": "Ecommerce",
-        "servicesBusiness": "Service Business",
+        "ecommerce": "E-commerce",
+        "servicesBusiness": "Restaurants & Services",
         "realEstate": "Real Estate",
         "automotive": "Automotive",
-        "retail": "Retail",
-        "multiBranch": "Multi-Branch",
+        "retail": "Fashion & Retail",
+        "multiBranch": "Multi-branch",
         "other": "Other"
       },
-      "primaryGoal": "Primary Goal (optional)",
-      "primaryGoalPlaceholder": "What's your main priority?",
+      "primaryGoal": "Primary Goal",
+      "primaryGoalPlaceholder": "What is your priority right now?",
       "primaryGoalOptions": {
-        "presence": "Build a strong digital presence that positions me as an authority in my market",
-        "leads": "Get more leads & clients to scale my business",
-        "both": "Do both — grow presence AND leads, as fast as possible",
+        "presence": "Build a strong digital presence that makes my brand a reference in its market",
+        "leads": "Get more orders and customers",
+        "both": "Both together, for faster growth",
         "notSure": "Not sure yet"
       },
       "servicesOfInterest": "Services of Interest (optional)",
@@ -539,192 +540,205 @@
         "demandGeneration": "Demand Generation",
         "growthPartner360": "Growth Partner 360"
       },
-      "budgetRange": "Monthly Budget Range (optional)",
+      "budgetRange": "Approximate Monthly Budget",
       "budgetPlaceholder": "Select a range",
       "budgetOptions": {
         "under1k": "Under $1,000",
-        "1kTo3k": "$1,000–$3,000",
-        "3kTo6k": "$3,000–$6,000",
+        "1kTo3k": "$1,000 – $3,000",
+        "3kTo6k": "$3,000 – $6,000",
         "6kPlus": "$6,000+",
         "preferNot": "Prefer not to say"
       },
       "whatsapp": "WhatsApp Number",
-      "whatsappPlaceholder": "+20 1XX XXX XXXX",
-      "email": "Email Address (optional)",
-      "emailPlaceholder": "your@email.com",
-      "preferredDate": "Pick your preferred call date",
-      "today": "Today",
+      "whatsappPlaceholder": "5X XXX XXXX",
+      "email": "Email",
+      "emailPlaceholder": "name@company.com",
       "briefNote": "Brief Note (optional)",
-      "briefNotePlaceholder": "Tell us about your business and goals...",
-      "submit": "Book Your Free Consultation Call",
-      "submitting": "Booking..."
+      "briefNotePlaceholder": "Tell us briefly about your business and goals...",
+      "submit": "Book Your Free Consultation",
+      "submitting": "Sending..."
     },
-    "success": "Thank you! We'll review your inquiry and be in touch shortly.",
-    "error": "Something went wrong. Please try again or reach us via WhatsApp.",
+    "booking": {
+      "received": "Got your details ✓ Pick a time for your call",
+      "openPage": "Open booking page"
+    },
+    "success": "Thank you! We'll review your request and get back to you shortly.",
+    "error": "Something went wrong. Please try again or reach us on WhatsApp.",
     "validation": {
       "fullNameRequired": "Full name is required",
-      "businessNameRequired": "Business name is required",
-      "marketRequired": "Please select your market",
+      "businessNameRequired": "Company name is required",
+      "industryRequired": "Please select your industry",
+      "primaryGoalRequired": "Please select your primary goal",
+      "budgetRequired": "Please select a budget range",
       "whatsappRequired": "WhatsApp number is required",
+      "whatsappInvalid": "Please enter a valid phone number",
       "emailInvalid": "Please enter a valid email address"
     }
   },
 
   "industries_chips": {
-    "medical": "Medical",
-    "ecommerce": "Ecommerce",
-    "serviceBusinesses": "Service Businesses",
-    "multiBranch": "Established Multi-branch Brands",
+    "medical": "Healthcare",
+    "ecommerce": "E-commerce",
+    "serviceBusinesses": "Restaurants & Services",
+    "multiBranch": "Multi-branch Brands",
     "realEstate": "Real Estate",
     "automotive": "Automotive"
   },
 
   "homeV2": {
+    "caseStudies": {
+      "eyebrow": "Our Work",
+      "heading": "Success Stories",
+      "sub": "Real results for brands we work with in Saudi Arabia and Egypt."
+    },
     "hero": {
-      "eyebrow": "For Ecommerce & Service Businesses in Egypt & Saudi Arabia",
-      "h1": "Turn Your Marketing Spend Into\n+30% More Revenue in 90 Days with our\nCompletely Done-For-You Growth System",
-      "h1Intro": "Turn Your Marketing Spend Into",
-      "h1Accent": "+30% More Revenue",
-      "h1Mid": "in 90 Days",
-      "h1Outro": "with our Completely Done-For-You Growth System",
-      "subheadline": "More orders, more customers, more revenue, without risking your budget or time on guesswork",
+      "eyebrow": "For ambitious stores and brands in Saudi Arabia and Egypt",
+      "h1": "30% or more revenue growth\nin 90 days\non the same marketing budget",
+      "h1Intro": "Turn the same marketing budget into",
+      "h1Accent": "30% or more revenue growth",
+      "h1Mid": "in 90 days",
+      "h1Outro": "with a growth system built for your brand",
+      "subheadline": "More orders, more bookings, higher returns, without risking time or money",
       "subItem1": "More orders",
-      "subItem2": "More customers",
-      "subItem3": "More revenue",
-      "subNote": "without risking your budget or time on guesswork",
-      "cta": "Book a free consultation call",
-      "ctaSubtext": "We'll show you exactly what's holding your growth back"
+      "subItem2": "More bookings",
+      "subItem3": "Higher returns",
+      "subNote": "Without risking time or money",
+      "cta": "Book your free consultation",
+      "ctaSubtext": "In under an hour, you'll know exactly what your brand is missing to grow revenue"
     },
     "logos": {
-      "heading": "Trusted by"
+      "heading": "Trusted by",
+      "clientAlt": "Client logo",
+      "partnerAlt": "Platform logo"
     },
     "whoWeAre": {
-      "sectionHeading": "Who are we?",
-      "mainHeadline": "The Marketing Partner That Grows Your Business\nNot Just Your Engagement numbers",
+      "sectionHeading": "Who We Are",
+      "mainHeadline": "The growth partner that builds your revenue\nnot just your engagement numbers",
       "blocks": [
         {
-          "title": "We don't \"run your ads,\" we build your growth system",
-          "body": "Every creative, every campaign, every strategy decision connects back to one goal: More customers, more revenue. Not more impressions on a report."
+          "title": "We don't just run your ads. We build your growth system",
+          "body": "Every piece of content, every campaign and every strategic decision serves one goal: more customers and more revenue, not impressions in a report."
         },
         {
-          "title": "You get one partner who sees the whole picture",
-          "body": "Not a content team, a media buyer, and an account manager who never talk to each other. One Project Manager. One unified strategy. Every part of your marketing working as one system."
+          "title": "One partner who sees the full picture",
+          "body": "Not separate content, media and account teams working in silos. One project manager, one unified strategy, and every part of your marketing working as one system."
         },
         {
-          "title": "We don't start with execution, we start with diagnosis",
-          "body": "Before we build anything, we map exactly where your growth is stuck and why. Then we build the system that fixes it specific to your business, not copy-pasted from someone else's."
+          "title": "We diagnose before we execute",
+          "body": "Before we build anything, we pinpoint where your growth stalls and why, then build the system that solves your brand's specific problem, not a copied playbook."
         },
         {
-          "title": "We only win when you win",
-          "body": "No long contracts that trap you. No vague KPIs. One clear revenue target, agreed on day one, and we work until we hit it."
+          "title": "We win when you win",
+          "body": "No long lock-in contracts. No vague KPIs. One clear revenue goal, agreed on day one, and we work until we reach it."
         }
       ]
     },
     "services": {
       "eyebrow": "Our Services",
       "cardCta": "Get started",
-      "sectionHeading": "Three Ways We Grow Your Revenue",
+      "sectionHeading": "Three ways we grow your revenue",
       "cards": [
         {
           "title": "Brand Presence",
-          "tagline": "Build brand equity that earns trust before the first ad.",
-          "body": "For businesses building a brand that earns trust before the sale. Monthly content strategy, design, motion, and social presence, planned around your business goals and delivered consistently, every single month."
+          "tagline": "A consistent presence. An identity that holds across every platform.",
+          "body": "For brands that earn trust before the sale: monthly content strategy, design and motion, social media account management and brand consistency, every single month."
         },
         {
           "title": "Demand Generation",
-          "tagline": "Paying customers in 14 days. No fluff, only results.",
-          "body": "For businesses that need paying customers immediately. Meta and Google campaigns built around your offer, launched in 14 days, optimized weekly until the numbers move. Strategy, creative coordination, and performance reporting, all handled."
+          "tagline": "Attention that turns into demand, and demand that turns into customers.",
+          "body": "For brands that need customers now: tracking setup, campaigns on Meta, Google, Snapchat and TikTok built around your offer, weekly optimization and clear performance reporting."
         },
         {
           "title": "Growth Partner 360",
-          "tagline": "Brand, content, ads: one team, one target, zero silos.",
-          "body": "For businesses that want everything running as one system. Brand, content, paid ads, and strategy, managed by one team, coordinated by one PM, accountable to one revenue target. This is the full partnership."
+          "tagline": "One partner. One accountability. Every growth tool.",
+          "body": "For brands that want everything working as one system: brand, content, ads and strategy, run by one team and one project manager, accountable for one revenue goal."
         }
       ],
-      "ctaText": "Still can't decide? Let's chat and help you pick",
-      "ctaButton": "Book a free consultation call"
+      "ctaText": "Not sure which path fits? Talk to us and we'll help you choose",
+      "ctaButton": "Book your free consultation"
     },
     "process": {
-      "sectionHeading": "From First Call to First Results",
-      "sectionSubheading": "Here's Exactly What Happens…",
+      "sectionHeading": "From first call to first result",
+      "sectionSubheading": "5 clear steps. Nothing random.",
       "steps": [
         {
-          "title": "Discovery",
-          "description": "We start with your business not your ad account. Where you are, where you want to go, and what's actually blocking your growth right now."
+          "title": "Discover",
+          "description": "We start with your business, not your ad accounts: where you are, where you want to be, and what is really holding growth back."
         },
         {
-          "title": "Recommendation",
-          "description": "We tell you exactly which package fits your situation and why. No upselling. No guesswork. Just the right system for where you are."
+          "title": "Recommend",
+          "description": "We tell you which path fits your situation and why, with no upselling and no guesswork."
         },
         {
-          "title": "Planning",
-          "description": "Your full growth plan, built, reviewed, and approved before anything goes live. You see every move before it's made."
+          "title": "Plan",
+          "description": "Your full growth plan is built, reviewed and approved before launch, so you see every step before it happens."
         },
         {
-          "title": "Execution",
-          "description": "We execute. You run your business. Campaigns go live, content ships, and your PM keeps everything moving, full visibility the entire way."
+          "title": "Execute",
+          "description": "We execute while you run your business: campaigns go live, content is delivered, and a project manager keeps everything moving, fully transparent."
         },
         {
-          "title": "Reporting & Optimization",
-          "description": "Every month we review what worked, what didn't, and what gets sharper next cycle. The system compounds. Results improve."
+          "title": "Review & improve",
+          "description": "Every month we review what worked, what didn't, and what improves next cycle. The system compounds. Results improve."
         }
       ],
-      "ctaButton": "Book a free consultation call"
+      "ctaButton": "Book your free consultation"
     },
     "testimonials": {
-      "sectionHeading": "This Is What Growth Looks Like",
-      "sectionSubheading": "What Our Clients Actually Say",
-      "ratingLabel": "from our clients",
+      "sectionHeading": "This Is What Real Growth Looks Like",
+      "sectionSubheading": "Results from some of our clients",
       "videoComing": "Video coming soon",
       "items": [
         {
           "id": "tp1",
           "clientName": "Sarah Ahmed",
           "clientTitle": "E-commerce Owner",
-          "quote": "Navara helped us grow our online store revenue by 40% in just 3 months.",
+          "quote": "Navara helped us grow our store revenue by 40% in just three months.",
           "resultsBadge": "+40% Revenue"
         },
         {
           "id": "tp2",
           "clientName": "Mohammed Al-Rashid",
           "clientTitle": "Marketing Director",
-          "quote": "The integrated growth system gave us clarity on exactly where to invest our budget.",
+          "quote": "The integrated growth system showed us exactly where to invest our budget.",
           "resultsBadge": null
         },
         {
           "id": "tp3",
           "clientName": "Fatima Hassan",
           "clientTitle": "Founder, Beauty Brand",
-          "quote": "Professional, results-driven, and always accountable. Best agency we have worked with.",
+          "quote": "Professional, results-driven, and always accountable. The best agency we have worked with.",
           "resultsBadge": null
         },
         {
           "id": "tp4",
           "clientName": "Khalid Al-Mansouri",
           "clientTitle": "CEO, Real Estate Developer",
-          "quote": "From zero digital presence to 200+ qualified leads a month. The Navara team delivered beyond expectations.",
+          "quote": "From almost no digital presence to 200+ qualified leads a month. The team exceeded my expectations.",
           "resultsBadge": "200+ Leads/mo"
         }
       ]
     },
     "riskReversal": {
-      "sectionHeading": "The Risk Is Ours, The Growth Is Yours",
+      "sectionHeading": "The risk is ours. The upside is yours.",
       "primary": {
-        "para1": "We'll map exactly where your business is leaking revenue and build your growth plan on the spot.",
-        "para2": "Keep the plan. Use it yourself if you want. No commitment, no pressure, no awkward follow-up.",
-        "para3": "Walk away whenever you want, no questions asked.",
-        "cta": "Book a free consultation call"
+        "para1": "We'll pinpoint exactly where your brand is losing revenue and build your growth plan on the spot.",
+        "para2": "Keep the plan and use it yourself if you like. No commitment, no pressure, no awkward follow-ups.",
+        "para3": "Stop any time, no questions asked.",
+        "cta": "Book your free consultation"
       },
       "guarantee": {
-        "heading": "And to make it even safer for you",
-        "condition": "If you work with us and don't see measurable revenue growth within 90 days",
-        "promise": "We work an additional month completely free until you hit your goals. No clauses. No fine print. We don't stop until the system works.",
-        "tagline": "We only make money when you grow. That's not a slogan, it's how we operate.",
+        "heading": "And for extra peace of mind",
+        "condition": "If you work with us and don't see real revenue growth within 90 days",
+        "promise": "We work an extra month completely free until you reach your goals. No fine print. We don't stop until the system works.",
+        "tagline": "We only win when you grow. That's not a slogan, it's how we work.",
         "badge": "90-Day Guarantee"
       }
     },
     "faq": {
       "sectionHeading": "Frequently Asked Questions"
     }
-  }
+  },
+
+  "_release": "neutral-2026-12"
 }

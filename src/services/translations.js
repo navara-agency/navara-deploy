@@ -42,6 +42,28 @@ function normalize(value) {
   return {};
 }
 
+// Content releases. A site-wide copy rewrite ships as new bundled locale files
+// (src/scripts/locales/<lang>.json) carrying a "_release" id. The first read
+// after such a deploy replaces the DB copy with the bundled one, once; later
+// dashboard edits merge on top and keep the same _release, so they survive.
+function bundledLocale(lang) {
+  try {
+    const p = require('path').join(__dirname, '..', 'scripts', 'locales', `${lang}.json`);
+    return JSON.parse(require('fs').readFileSync(p, 'utf8'));
+  } catch {
+    return null;
+  }
+}
+
+async function applyReleaseIfNewer(lang, row, current) {
+  const bundled = bundledLocale(lang);
+  if (!bundled || !bundled._release || (current && current._release === bundled._release)) return current;
+  row.keysJson = bundled;
+  await row.save();
+  try { require('../config/logger').info(`translations: ${lang} replaced by bundled release ${bundled._release}`); } catch { /* logger optional */ }
+  return bundled;
+}
+
 async function getTranslations(lang) {
   const { Translation } = require('../models');
   const row = await Translation.findOne({ where: { lang } });
@@ -66,7 +88,12 @@ async function getTranslations(lang) {
     } catch { /* non-fatal — return normalized anyway */ }
   }
 
-  return { lang: row.lang, keys: normalized };
+  let keys = normalized;
+  try {
+    keys = await applyReleaseIfNewer(lang, row, normalized);
+  } catch { /* non-fatal: serve what the DB has */ }
+
+  return { lang: row.lang, keys };
 }
 
 async function mergeTranslations(lang, partial) {
