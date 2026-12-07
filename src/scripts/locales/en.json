@@ -234,6 +234,7 @@
     "stats": {
       "clients": "Clients",
       "countries": "Countries served",
+      "markets": "Countries served",
       "roas": "Avg. ROAS"
     },
     "seo": {
